@@ -27,3 +27,6 @@ Projeto desenvolvido em Java com foco em Programação Orientada a Objetos (POO)
 
 ## Objetivo do projeto
 Projeto criado para praticar lógica de programação e consolidar fundamentos de Java durante o início da graduação em Análise e Desenvolvimento de Sistemas.
+
+# Demonstração
+![Menu do sistema](sistem.png)
